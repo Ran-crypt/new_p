@@ -1,1 +1,1 @@
-console.log('Привет_v1')
+console.log('Привет_v2')
